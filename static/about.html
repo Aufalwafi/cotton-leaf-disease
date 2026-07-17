@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edukasi - AgriDetect</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans min-h-screen flex flex-col">
+
+    <nav class="bg-white border-b border-slate-200 shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <svg class="h-8 w-8 text-emerald-600 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3" />
+                    </svg>
+                    <span class="font-bold text-xl text-slate-800 tracking-tight">AgriDetect<span class="text-emerald-600">.</span></span>
+                </div>
+                <div class="flex items-center space-x-1 sm:space-x-4">
+                    <a href="/diagnosis" class="px-3 py-2 rounded-md text-sm font-medium text-slate-600 hover:bg-slate-50">Diagnosis</a>
+                    <a href="/about" class="px-3 py-2 rounded-md text-sm font-medium bg-emerald-50 text-emerald-700">Tentang Kapas</a>
+                    <a href="/api-docs" class="px-3 py-2 rounded-md text-sm font-medium text-slate-600 hover:bg-slate-50">API Docs</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow max-w-4xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-12 fade-in">
+        <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200">
+            <h2 class="text-3xl font-bold text-slate-900 mb-6">Mengenal Tumbuhan Kapas (Gossypium)</h2>
+            <div class="prose prose-slate prose-emerald max-w-none">
+                <p class="text-slate-600 leading-relaxed mb-4">
+                    Kapas merupakan salah satu tanaman penghasil serat paling penting di dunia. Secara botani, ia berasal dari genus <em>Gossypium</em>.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 my-8">
+                    <div class="bg-slate-50 p-5 rounded-xl border border-slate-100">
+                        <h3 class="font-semibold text-slate-800 mb-2">Karakteristik Pertumbuhan</h3>
+                        <p class="text-sm text-slate-600">Tanaman ini tumbuh optimal di iklim tropis dan subtropis. Buahnya akan pecah saat matang, memperlihatkan serat putih pelindung biji.</p>
+                    </div>
+                    <div class="bg-slate-50 p-5 rounded-xl border border-slate-100">
+                        <h3 class="font-semibold text-slate-800 mb-2">Nilai Ekonomi</h3>
+                        <p class="text-sm text-slate-600">Menghasilkan serat untuk tekstil, ekstrak minyak biji, serta bungkil sebagai pakan ternak.</p>
+                    </div>
+                </div>
+                <h3 class="text-lg font-bold text-slate-900 mt-6 mb-3">Tantangan Penyakit Agrikultur</h3>
+                <ul class="list-disc pl-5 space-y-2 text-slate-600 mb-6">
+                    <li><strong>Bacterial Blight:</strong> Bercak daun menyudut akibat bakteri.</li>
+                    <li><strong>Fusarium Wilt:</strong> Penyakit layu akibat patogen jamur tanah.</li>
+                    <li><strong>Leaf Curl Virus:</strong> Pengeritingan daun yang ditularkan oleh kutu kebul.</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

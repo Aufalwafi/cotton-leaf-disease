@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API - AgriDetect</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans min-h-screen flex flex-col">
+
+    <nav class="bg-white border-b border-slate-200 shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <svg class="h-8 w-8 text-emerald-600 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3" />
+                    </svg>
+                    <span class="font-bold text-xl text-slate-800 tracking-tight">AgriDetect<span class="text-emerald-600">.</span></span>
+                </div>
+                <div class="flex items-center space-x-1 sm:space-x-4">
+                    <a href="/diagnosis" class="px-3 py-2 rounded-md text-sm font-medium text-slate-600 hover:bg-slate-50">Diagnosis</a>
+                    <a href="/about" class="px-3 py-2 rounded-md text-sm font-medium text-slate-600 hover:bg-slate-50">Tentang Kapas</a>
+                    <a href="/api-docs" class="px-3 py-2 rounded-md text-sm font-medium bg-emerald-50 text-emerald-700">API Docs</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow max-w-5xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-12 fade-in">
+        <div class="bg-slate-900 text-slate-50 rounded-2xl shadow-xl overflow-hidden border border-slate-800">
+            <div class="p-6 border-b border-slate-700 bg-slate-800/50 flex justify-between items-center">
+                <div>
+                    <h2 class="text-xl font-bold text-white">API Reference</h2>
+                    <p class="text-slate-400 text-sm mt-1">Integrasikan kemampuan deteksi ke dalam aplikasi pihak ketiga.</p>
+                </div>
+                <span class="bg-emerald-500/20 text-emerald-400 px-3 py-1 rounded-full text-xs font-mono font-bold">v2.0.0</span>
+            </div>
+            <div class="p-6 md:p-8 space-y-8">
+                <div>
+                    <h3 class="text-sm font-bold text-slate-400 uppercase tracking-wider mb-3">Endpoint Prediksi</h3>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <span class="bg-blue-600 text-white font-mono px-3 py-1.5 rounded text-sm font-bold shadow-sm">POST</span>
+                        <code class="text-emerald-400 font-mono text-lg">/api/v1/predict</code>
+                    </div>
+                </div>
+                <hr class="border-slate-700">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-sm font-bold text-slate-400 uppercase tracking-wider mb-3">Contoh cURL</h3>
+                        <div class="bg-black/50 p-4 rounded-lg border border-slate-700 font-mono text-sm overflow-x-auto text-slate-300">
+<pre>curl -X 'POST' \
+  'http://localhost:8000/api/v1/predict' \
+  -F 'file=@daun_sample.jpg'</pre>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-sm font-bold text-slate-400 uppercase tracking-wider mb-3">Respons (JSON)</h3>
+                        <div class="bg-black/50 p-4 rounded-lg border border-slate-700 font-mono text-sm overflow-x-auto text-emerald-400">
+<pre>{
+  <span class="text-blue-300">"success"</span>: <span class="text-orange-300">true</span>,
+  <span class="text-blue-300">"prediction"</span>: <span class="text-yellow-300">"diseased cotton leaf"</span>,
+  <span class="text-blue-300">"confidence"</span>: <span class="text-orange-300">0.985</span>
+}</pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
